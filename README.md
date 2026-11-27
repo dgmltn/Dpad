@@ -57,3 +57,7 @@ is the manual checklist for that pass.
 
 The protocol offers no way to enumerate apps installed on a TV, so shortcuts come from a
 curated catalog of known app-link URLs in `:domain`, plus user-entered custom entries.
+
+## License
+
+Dpad is open source under the [Apache License 2.0](LICENSE).
